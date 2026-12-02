@@ -198,6 +198,8 @@ h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.03em;line-height:1.12;margi
 .card-link{display:inline-flex;align-items:center;gap:7px;margin-top:16px;align-self:flex-start;font-size:12.5px;font-weight:750;
   color:var(--cyan);border:1px solid rgba(34,211,238,.38);background:rgba(34,211,238,.07);padding:8px 13px;border-radius:9px;transition:.2s}
 .card-link:hover{background:rgba(34,211,238,.15);box-shadow:0 0 18px rgba(34,211,238,.18)}
+.card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.card-actions .card-link{margin-top:0}
 .note{position:relative;display:flex;gap:18px;align-items:flex-start;margin-top:26px;padding:22px 24px;border-radius:16px;overflow:hidden;
   background:linear-gradient(160deg,rgba(16,26,43,.92),rgba(8,14,26,.92));border:1px solid var(--line)}
 .note::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--cyan),var(--blue))}
@@ -370,6 +372,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>FastFood</h3>
           <p>Punto de venta para restaurantes: cada pedido de mesa llega a cocina en tiempo real. Salón, delivery, menú, caja, costos, recetas, usuarios y bitácora.</p>
           <div class="tags"><span>POS</span><span>Android</span><span>Tasa BCV</span><span>Respaldo</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20FastFood." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -378,6 +381,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Bombones Gustazos</h3>
           <p>Producción, reparto, ventas y cobros. Explosión de materiales, rutas óptimas en Google Maps, dashboard de ganancias, deudas y abonos.</p>
           <div class="tags"><span>Producción</span><span>GPS</span><span>Dashboard</span><span>Respaldo</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Bombones%20Gustazos." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -386,7 +390,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Venetasa</h3>
           <p>Tasa diaria de dólar, euro y Binance convertida a bolívares según BCV. Calculadora, historial por día y pagos por banco configurables. Gratuita.</p>
           <div class="tags"><span>Gratuita</span><span>Calculadora</span><span>Historial</span><span>Venezuela</span></div>
-          <a class="card-link" href="https://capupo2016.github.io/venetasa/" target="_blank" rel="noopener">⬇ Descargar APK</a>
+          <div class="card-actions"><a class="card-link" href="https://capupo2016.github.io/venetasa/" target="_blank" rel="noopener">⬇ Descargar APK</a>
+            <a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20informacion%20sobre%20Venetasa%20y%20su%20adaptacion." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -395,6 +400,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Internautas System</h3>
           <p>Oficina y campo sincronizados por JSON HTTP para instalar y dar soporte a clientes de fibra óptica e inalámbrica. Mapas, rutas y cola offline.</p>
           <div class="tags"><span>JSON HTTP</span><span>Offline</span><span>GPS</span><span>Mapas</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Internautas%20System." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -403,6 +409,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Impulso JB</h3>
           <p>Ventas de contado y crédito con rutas GPS, agenda, entregas, facturas y deudas de clientes, promotores y proveedores. Cierre de ruta y facturación.</p>
           <div class="tags"><span>C#</span><span>Rutas</span><span>Facturación</span><span>CSV</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Impulso%20JB." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -411,6 +418,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Dental Office</h3>
           <p>Consultorio odontológico en el navegador: citas, historias clínicas, procedimientos y administración de pacientes, con tasa BCV y respaldos.</p>
           <div class="tags"><span>Citas</span><span>Historias clínicas</span><span>Respaldo</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Dental%20Office." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -419,7 +427,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Evaluador EF</h3>
           <p>Evaluación del rendimiento físico estudiantil según género y semestre. Reportes individuales y por grupo en Excel y PDF.</p>
           <div class="tags"><span>Gratuita</span><span>Educación</span><span>Excel</span><span>PDF</span></div>
-          <a class="card-link" href="https://capupo2016.github.io/evaluador-ef/" target="_blank" rel="noopener">⬇ Descargar APK</a>
+          <div class="card-actions"><a class="card-link" href="https://capupo2016.github.io/evaluador-ef/" target="_blank" rel="noopener">⬇ Descargar APK</a>
+            <a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20informacion%20sobre%20Evaluador%20EF%20y%20su%20adaptacion." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -428,6 +437,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Ficha Técnica PC</h3>
           <p>Inventario técnico de equipos de cómputo: hardware, sistema y periféricos recopilados desde el navegador.</p>
           <div class="tags"><span>Inventario</span><span>Hardware</span><span>Web</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Ficha%20T%C3%A9cnica%20PC." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -436,6 +446,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Impresor Mosaico</h3>
           <p>Divide una imagen en varias hojas carta para imprimirla en formato mosaico o póster de gran tamaño.</p>
           <div class="tags"><span>Python</span><span>PySide6</span><span>Impresión</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Impresor%20Mosaico." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -444,6 +455,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>Prevemed</h3>
           <p>Salud ocupacional: citas, visitas y exámenes de empleados de una o varias empresas. Rutas GPS, tasa BCV y respaldo de datos.</p>
           <div class="tags"><span>SST</span><span>GPS</span><span>Respaldo</span><span>Tasa BCV</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20Prevemed." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
@@ -452,6 +464,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
         <div class="body"><h3>JJ Fresh</h3>
           <p>Punto de venta para abasto y bodega: facturación, inventario, caja, adelantos de efectivo, impresión y PDF, con bitácora de auditoría permanente.</p>
           <div class="tags"><span>.NET 9</span><span>Windows Forms</span><span>PDF</span><span>Auditoría</span></div>
+          <div class="card-actions"><a class="card-link" href="https://wa.me/584248042903?text=Hola%2C%20quiero%20cotizar%20JJ%20Fresh." target="_blank" rel="noopener">Pedir cotización →</a></div>
         </div>
       </article>
 
