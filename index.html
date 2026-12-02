@@ -36,10 +36,10 @@ header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);back
 .nav{max-width:var(--max);margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.16em;font-size:15px}
 .mark{width:36px;height:36px;border-radius:10px;display:block;box-shadow:0 0 24px rgba(34,211,238,.28)}
-.navlinks{display:flex;gap:26px;font-size:13px;color:var(--mut);font-weight:600}
-.navlinks a:hover{color:var(--cyan)}
-.navcta{border:1px solid rgba(34,211,238,.45);color:var(--cyan);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;transition:.2s}
-.navcta:hover{background:rgba(34,211,238,.10);box-shadow:0 0 22px rgba(34,211,238,.18)}
+.navlinks{display:flex;gap:10px;font-size:13px;font-weight:600}
+.navlinks a,.navcta{border:1px solid rgba(34,211,238,.45);color:var(--cyan);padding:9px 16px;border-radius:999px;
+  font-size:13px;font-weight:700;transition:.2s;white-space:nowrap}
+.navlinks a:hover,.navcta:hover{background:rgba(34,211,238,.10);box-shadow:0 0 22px rgba(34,211,238,.18)}
 @media(max-width:720px){.navlinks{display:none}}
 
 /* ---------- Hero ---------- */
@@ -182,7 +182,6 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
     <nav class="navlinks">
       <a href="#sistemas">Sistemas</a>
       <a href="#perfil">Perfil</a>
-      <a href="#contacto">Contacto</a>
     </nav>
     <a class="navcta" href="#contacto">Contacto ↓</a>
   </div>
