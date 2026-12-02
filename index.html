@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://capupo2016.github.io/cusoft/imagenes/fastfood.png">
 <link rel="icon" type="image/svg+xml" href="imagenes/logo.svg">
 <link rel="apple-touch-icon" href="imagenes/logo.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"CUSOFT","description":"Servicios tecnológicos en Punto Fijo: redes e internet, cámaras de seguridad, software a medida, soporte técnico y fabricación digital 3D.","url":"https://capupo2016.github.io/cusoft/","telephone":"+584248042903","email":"capupo2016@gmail.com","areaServed":"Punto Fijo, Falcón, Venezuela","founder":{"@type":"Person","name":"Carlos Alberto Ramírez","jobTitle":"Ingeniero en Sistemas"}}</script>
 <style>
 :root{
   --bg:#070b14; --bg2:#0b1220; --card:#101a2b; --card2:#0d1626;
@@ -258,12 +260,43 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 @keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 @media(max-width:560px){.wa-float{right:16px;bottom:16px;width:54px;height:54px}}
 
+/* ---------- Detalles de acabado ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:70;
+  background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet));
+  box-shadow:0 0 12px rgba(34,211,238,.6)}
+.navlinks a.on{color:var(--cyan);background:rgba(34,211,238,.08);border-color:rgba(34,211,238,.28)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:rgba(34,211,238,.28);color:#fff}
+.svc-media img{transition:transform .55s ease}
+.svc-media:hover img{transform:scale(1.03)}
+@keyframes heroIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-grid > *{animation:heroIn .7s ease both}
+.hero-grid > *:nth-child(2){animation-delay:.12s}
+.stats{animation:heroIn .7s ease .22s both}
+@media(prefers-reduced-motion:reduce){.hero-grid > *,.stats{animation:none}}
+@media(max-width:960px){section[id],.svc[id],.panel[id]{scroll-margin-top:136px}}
+
+/* ---------- Cierre / llamada final ---------- */
+.cta-band{display:grid;grid-template-columns:1.35fr auto;gap:30px;align-items:center;padding:42px 44px;border-radius:22px;
+  border:1px solid rgba(34,211,238,.26);position:relative;overflow:hidden;
+  background:radial-gradient(120% 160% at 0% 0%,rgba(34,211,238,.14),transparent 50%),linear-gradient(160deg,var(--card),var(--card2));
+  box-shadow:0 24px 60px rgba(0,0,0,.34)}
+.cta-band::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(139,92,246,.20),transparent 70%);pointer-events:none}
+.cta-band h2{margin:10px 0 8px}
+.cta-actions{display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}
+.cta-actions .btn{justify-content:center;white-space:nowrap}
+@media(max-width:820px){.cta-band{grid-template-columns:1fr;padding:30px}.cta-actions{flex-direction:row;flex-wrap:wrap}}
+.top-link{color:var(--cyan);font-weight:700}
+.top-link:hover{text-decoration:underline;text-underline-offset:3px}
+
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.show{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.slide{transition:none}}
 </style>
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header>
   <div class="nav">
@@ -308,10 +341,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
     </div>
 
     <div class="stats">
-      <div class="stat"><b>5</b><small>Líneas de servicio</small></div>
-      <div class="stat"><b>11</b><small>Sistemas propios</small></div>
-      <div class="stat"><b>15</b><small>Años de experiencia</small></div>
-      <div class="stat"><b>100%</b><small>Atención directa</small></div>
+      <div class="stat"><b data-count="5">5</b><small>Líneas de servicio</small></div>
+      <div class="stat"><b data-count="11">11</b><small>Sistemas propios</small></div>
+      <div class="stat"><b data-count="15">15</b><small>Años de experiencia</small></div>
+      <div class="stat"><b data-count="100" data-suffix="%">100%</b><small>Atención directa</small></div>
     </div>
   </div>
 
@@ -534,7 +567,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
     <div class="grid" id="grid">
 
       <article class="card reveal" data-cat="web movil">
-        <div class="thumb"><span class="chip">Web + Android</span><img src="imagenes/fastfood.png" alt="FastFood"></div>
+        <div class="thumb"><span class="chip">Web + Android</span><img loading="lazy" decoding="async" src="imagenes/fastfood.png" alt="FastFood"></div>
         <div class="body"><h3>FastFood</h3>
           <p>Punto de venta para restaurantes: cada pedido de mesa llega a cocina en tiempo real. Salón, delivery, menú, caja, costos, recetas, usuarios y bitácora.</p>
           <div class="tags"><span>POS</span><span>Android</span><span>Tasa BCV</span><span>Respaldo</span></div>
@@ -542,7 +575,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="movil">
-        <div class="thumb"><span class="chip">Android</span><img src="imagenes/bombones-gustazos.jpg" alt="Bombones Gustazos"></div>
+        <div class="thumb"><span class="chip">Android</span><img loading="lazy" decoding="async" src="imagenes/bombones-gustazos.jpg" alt="Bombones Gustazos"></div>
         <div class="body"><h3>Bombones Gustazos</h3>
           <p>Producción, reparto, ventas y cobros. Explosión de materiales, rutas óptimas en Google Maps, dashboard de ganancias, deudas y abonos.</p>
           <div class="tags"><span>Producción</span><span>GPS</span><span>Dashboard</span><span>Respaldo</span></div>
@@ -550,7 +583,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="movil">
-        <div class="thumb"><span class="chip">Android</span><img src="imagenes/venetasa.jpg" alt="Venetasa"></div>
+        <div class="thumb"><span class="chip">Android</span><img loading="lazy" decoding="async" src="imagenes/venetasa.jpg" alt="Venetasa"></div>
         <div class="body"><h3>Venetasa</h3>
           <p>Tasa diaria de dólar, euro y Binance convertida a bolívares según BCV. Calculadora, historial por día y pagos por banco configurables. Gratuita.</p>
           <div class="tags"><span>Gratuita</span><span>Calculadora</span><span>Historial</span><span>Venezuela</span></div>
@@ -559,7 +592,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="web movil">
-        <div class="thumb"><span class="chip">Web + Android</span><img src="imagenes/internautas-system.png" alt="Internautas System"></div>
+        <div class="thumb"><span class="chip">Web + Android</span><img loading="lazy" decoding="async" src="imagenes/internautas-system.png" alt="Internautas System"></div>
         <div class="body"><h3>Internautas System</h3>
           <p>Oficina y campo sincronizados por JSON HTTP para instalar y dar soporte a clientes de fibra óptica e inalámbrica. Mapas, rutas y cola offline.</p>
           <div class="tags"><span>JSON HTTP</span><span>Offline</span><span>GPS</span><span>Mapas</span></div>
@@ -567,7 +600,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="escritorio movil">
-        <div class="thumb"><span class="chip">Escritorio + Android</span><img src="imagenes/impulso-jb.jpg" alt="Impulso JB"></div>
+        <div class="thumb"><span class="chip">Escritorio + Android</span><img loading="lazy" decoding="async" src="imagenes/impulso-jb.jpg" alt="Impulso JB"></div>
         <div class="body"><h3>Impulso JB</h3>
           <p>Ventas de contado y crédito con rutas GPS, agenda, entregas, facturas y deudas de clientes, promotores y proveedores. Cierre de ruta y facturación.</p>
           <div class="tags"><span>C#</span><span>Rutas</span><span>Facturación</span><span>CSV</span></div>
@@ -575,7 +608,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="web">
-        <div class="thumb"><span class="chip">Web</span><img src="imagenes/dental-office.png" alt="Dental Office"></div>
+        <div class="thumb"><span class="chip">Web</span><img loading="lazy" decoding="async" src="imagenes/dental-office.png" alt="Dental Office"></div>
         <div class="body"><h3>Dental Office</h3>
           <p>Consultorio odontológico en el navegador: citas, historias clínicas, procedimientos y administración de pacientes, con tasa BCV y respaldos.</p>
           <div class="tags"><span>Citas</span><span>Historias clínicas</span><span>Respaldo</span></div>
@@ -583,7 +616,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="movil">
-        <div class="thumb"><span class="chip">Android</span><img src="imagenes/evaluador-ef.jpg" alt="Evaluador EF"></div>
+        <div class="thumb"><span class="chip">Android</span><img loading="lazy" decoding="async" src="imagenes/evaluador-ef.jpg" alt="Evaluador EF"></div>
         <div class="body"><h3>Evaluador EF</h3>
           <p>Evaluación del rendimiento físico estudiantil según género y semestre. Reportes individuales y por grupo en Excel y PDF.</p>
           <div class="tags"><span>Gratuita</span><span>Educación</span><span>Excel</span><span>PDF</span></div>
@@ -592,7 +625,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="web">
-        <div class="thumb"><span class="chip">Web</span><img src="imagenes/ficha-tecnica-pc.png" alt="Ficha Técnica PC"></div>
+        <div class="thumb"><span class="chip">Web</span><img loading="lazy" decoding="async" src="imagenes/ficha-tecnica-pc.png" alt="Ficha Técnica PC"></div>
         <div class="body"><h3>Ficha Técnica PC</h3>
           <p>Inventario técnico de equipos de cómputo: hardware, sistema y periféricos recopilados desde el navegador.</p>
           <div class="tags"><span>Inventario</span><span>Hardware</span><span>Web</span></div>
@@ -600,7 +633,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="escritorio">
-        <div class="thumb"><span class="chip">Escritorio</span><img src="imagenes/impresor-mosaico.png" alt="Impresor Mosaico"></div>
+        <div class="thumb"><span class="chip">Escritorio</span><img loading="lazy" decoding="async" src="imagenes/impresor-mosaico.png" alt="Impresor Mosaico"></div>
         <div class="body"><h3>Impresor Mosaico</h3>
           <p>Divide una imagen en varias hojas carta para imprimirla en formato mosaico o póster de gran tamaño.</p>
           <div class="tags"><span>Python</span><span>PySide6</span><span>Impresión</span></div>
@@ -608,7 +641,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="movil">
-        <div class="thumb"><span class="chip">Android</span><img src="imagenes/prevemed.jpg" alt="Prevemed"></div>
+        <div class="thumb"><span class="chip">Android</span><img loading="lazy" decoding="async" src="imagenes/prevemed.jpg" alt="Prevemed"></div>
         <div class="body"><h3>Prevemed</h3>
           <p>Salud ocupacional: citas, visitas y exámenes de empleados de una o varias empresas. Rutas GPS, tasa BCV y respaldo de datos.</p>
           <div class="tags"><span>SST</span><span>GPS</span><span>Respaldo</span><span>Tasa BCV</span></div>
@@ -616,7 +649,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       </article>
 
       <article class="card reveal" data-cat="escritorio">
-        <div class="thumb"><span class="chip">Escritorio</span><img src="imagenes/jj-fresh.png" alt="JJ Fresh"></div>
+        <div class="thumb"><span class="chip">Escritorio</span><img loading="lazy" decoding="async" src="imagenes/jj-fresh.png" alt="JJ Fresh"></div>
         <div class="body"><h3>JJ Fresh</h3>
           <p>Punto de venta para abasto y bodega: facturación, inventario, caja, adelantos de efectivo, impresión y PDF, con bitácora de auditoría permanente.</p>
           <div class="tags"><span>.NET 9</span><span>Windows Forms</span><span>PDF</span><span>Auditoría</span></div>
@@ -663,12 +696,27 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
     </div>
   </section>
 
+  <section class="blk" id="cotizar">
+    <div class="cta-band reveal">
+      <div>
+        <div class="kicker">Siguiente paso</div>
+        <h2>Cuéntame qué hay que resolver.</h2>
+        <p class="sub">Diagnóstico sin compromiso: si es algo que puedo resolver, te lo digo; si no, también. Atención directa en Punto Fijo y alrededores.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn primary" href="https://wa.me/584248042903" target="_blank" rel="noopener">💬 Escribir por WhatsApp</a>
+        <a class="btn ghost" href="mailto:capupo2016@gmail.com">✉ Enviar correo</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap flexfoot">
     <span>© <span id="anio"></span> CUSOFT · Carlos Alberto Ramírez.</span>
     <span>Redes · Cámaras · Software · Soporte · 3D · Punto Fijo, Venezuela</span>
+    <a class="top-link" href="#inicio">↑ Volver arriba</a>
   </div>
 </footer>
 
@@ -686,6 +734,56 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 
 <script>
 document.getElementById('anio').textContent = new Date().getFullYear();
+
+/* ---- Barra de progreso de lectura ---- */
+var barraProgreso = document.getElementById('progress');
+function actualizarProgreso(){
+  var total = document.documentElement.scrollHeight - window.innerHeight;
+  barraProgreso.style.width = (total > 0 ? (window.scrollY / total) * 100 : 0) + '%';
+}
+window.addEventListener('scroll', actualizarProgreso, { passive: true });
+window.addEventListener('resize', actualizarProgreso);
+actualizarProgreso();
+
+/* ---- Enlace activo del menu segun la seccion visible ---- */
+var enlacesMenu = Array.prototype.slice.call(document.querySelectorAll('.navlinks a'));
+var seccionesMenu = enlacesMenu.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+if ('IntersectionObserver' in window) {
+  var obsMenu = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var idx = seccionesMenu.indexOf(e.target);
+      enlacesMenu.forEach(function(a, i){ a.classList.toggle('on', i === idx); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  seccionesMenu.forEach(function(s){ if (s) obsMenu.observe(s); });
+}
+
+/* ---- Contadores de las estadisticas ---- */
+var statsEl = document.querySelector('.stats');
+if (statsEl && 'IntersectionObserver' in window) {
+  var contado = false;
+  var obsStats = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting || contado) return;
+      contado = true;
+      document.querySelectorAll('.stat b[data-count]').forEach(function(b){
+        var fin = parseInt(b.dataset.count, 10) || 0;
+        var sufijo = b.dataset.suffix || '';
+        var inicio = null;
+        function paso(t){
+          if (inicio === null) inicio = t;
+          var k = Math.min((t - inicio) / 1100, 1);
+          b.textContent = Math.round(fin * (1 - Math.pow(1 - k, 3))) + sufijo;
+          if (k < 1) requestAnimationFrame(paso);
+        }
+        requestAnimationFrame(paso);
+      });
+      obsStats.disconnect();
+    });
+  }, { threshold: 0.4 });
+  obsStats.observe(statsEl);
+}
 
 /* ---- Carrusel de servicios ---- */
 var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
@@ -731,7 +829,7 @@ function mostrarImagen(i){
   var img = galeria[actual];
   lbImg.src = img.currentSrc || img.src;
   lbImg.alt = img.alt;
-  lbCount.textContent = (actual + 1) + ' / ' + galeria.length;
+  lbCount.textContent = (img.alt ? img.alt + ' · ' : '') + (actual + 1) + ' / ' + galeria.length;
 }
 function abrirLightbox(img){
   galeria = imagenesVisibles();
@@ -751,7 +849,13 @@ function navegar(paso){
   mostrarImagen(actual + paso);
 }
 document.querySelectorAll('.thumb img').forEach(function(img){
+  img.setAttribute('tabindex','0');
+  img.setAttribute('role','button');
+  img.setAttribute('aria-label','Ampliar imagen de ' + (img.alt || 'sistema'));
   img.addEventListener('click', function(){ abrirLightbox(img); });
+  img.addEventListener('keydown', function(e){
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirLightbox(img); }
+  });
 });
 document.getElementById('lbClose').addEventListener('click', cerrarLightbox);
 document.getElementById('lbPrev').addEventListener('click', function(){ navegar(-1); });
