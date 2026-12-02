@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Soporte técnico: instalación, optimización y mantenimiento de equipos Windows">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16243a"/><stop offset="1" stop-color="#0d1626"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1"/><stop offset="1" stop-color="#7c8ca4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+
+  <!-- placa base -->
+  <rect x="120" y="100" width="380" height="300" rx="18" fill="url(#chip)" stroke="#2c3b53"/>
+  <g stroke="#22d3ee" stroke-opacity=".35" stroke-width="2" fill="none">
+    <path d="M150 140h80v50h60M150 200h40v70h-40M290 380v-60h70v-40M420 140h50v60h-30"/>
+    <rect x="330" y="150" width="80" height="52" rx="6"/>
+    <rect x="150" y="300" width="70" height="40" rx="6"/>
+  </g>
+  <g fill="#34d399">
+    <circle cx="150" cy="140" r="4"/><circle cx="230" cy="190" r="4"/><circle cx="190" cy="270" r="4"/>
+    <circle cx="360" cy="380" r="4"/><circle cx="470" cy="140" r="4"/>
+  </g>
+
+  <!-- CPU central -->
+  <rect x="250" y="200" width="150" height="150" rx="14" fill="#101a2b" stroke="#22d3ee" stroke-opacity=".7"/>
+  <rect x="276" y="226" width="98" height="98" rx="10" fill="#0a1322" stroke="#3b82f6"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="2" stroke-opacity=".7">
+    <path d="M298 258h54M298 276h34M298 294h46"/>
+  </g>
+  <circle cx="325" cy="240" r="4" fill="#34d399"/>
+  <g stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-opacity=".55">
+    <path d="M250 230h-16M250 260h-16M250 290h-16M250 320h-16"/>
+    <path d="M400 230h16M400 260h16M400 290h16M400 320h16"/>
+    <path d="M280 200v-16M310 200v-16M340 200v-16M370 200v-16"/>
+    <path d="M280 350v16M310 350v16M340 350v16M370 350v16"/>
+  </g>
+
+  <!-- llave inglesa -->
+  <g transform="translate(520 150) rotate(18)">
+    <path d="M60 0a46 46 0 0 0-32 78l-24 24 22 22 24-24A46 46 0 1 0 60 0Zm0 26a20 20 0 1 1-20 20 20 20 0 0 1 20-20Z" fill="url(#metal)"/>
+    <rect x="70" y="96" width="150" height="26" rx="12" fill="url(#metal)"/>
+    <rect x="196" y="92" width="34" height="34" rx="10" fill="#94a3b8"/>
+  </g>
+
+  <!-- escudo de proteccion -->
+  <g transform="translate(560 330)">
+    <path d="M60 0l60 24v58c0 40-32 66-60 78-28-12-60-38-60-78V24Z" fill="#0d1626" stroke="#34d399" stroke-width="2.5"/>
+    <path d="M34 80l20 20 36-44" fill="none" stroke="#34d399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="300" y="462" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="15" letter-spacing="3">WINDOWS · EQUIPOS · MANTENIMIENTO</text>
+</svg>

@@ -3,8 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CUSOFT — Sistemas a medida para operaciones reales</title>
-<meta name="description" content="Once sistemas propios para web, escritorio y móvil. Ingeniería precisa para negocios que necesitan control, trazabilidad y resultados.">
+<title>CUSOFT — Redes, cámaras, software y soporte en Punto Fijo</title>
+<meta name="description" content="Servicios tecnológicos integrales en Punto Fijo: redes e internet, cámaras de seguridad CCTV/IP, software a medida, soporte técnico y fabricación digital 3D. 15 años de experiencia.">
+<meta name="theme-color" content="#070b14">
+<meta property="og:title" content="CUSOFT — Servicios tecnológicos integrales en Punto Fijo">
+<meta property="og:description" content="Redes, cámaras de seguridad, software a medida, soporte técnico y fabricación digital 3D. Ingeniería informática con 15 años de experiencia.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capupo2016.github.io/cusoft/">
+<meta property="og:image" content="https://capupo2016.github.io/cusoft/imagenes/fastfood.png">
 <link rel="icon" type="image/svg+xml" href="imagenes/logo.svg">
 <link rel="apple-touch-icon" href="imagenes/logo.svg">
 <style>
@@ -12,14 +18,14 @@
   --bg:#070b14; --bg2:#0b1220; --card:#101a2b; --card2:#0d1626;
   --line:rgba(148,163,184,.14); --txt:#e8eef8; --mut:#94a3b8;
   --cyan:#22d3ee; --blue:#3b82f6; --violet:#8b5cf6; --green:#34d399;
-  --radius:18px; --max:1180px;
+  --amber:#fbbf24; --radius:18px; --max:1180px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
   background:var(--bg); color:var(--txt); min-height:100vh;
   font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
-  line-height:1.6; -webkit-font-smoothing:antialiased;
+  line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden;
   background-image:
     radial-gradient(900px 500px at 12% -5%,rgba(34,211,238,.10),transparent 60%),
     radial-gradient(700px 500px at 88% 8%,rgba(139,92,246,.11),transparent 60%),
@@ -30,27 +36,38 @@ body{
 .wrap{max-width:var(--max);margin:auto;padding:0 22px}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
+section[id],.svc[id]{scroll-margin-top:100px}
 
 /* ---------- Cabecera ---------- */
-header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:rgba(7,11,20,.78);backdrop-filter:blur(14px)}
-.nav{max-width:var(--max);margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.16em;font-size:15px}
-.mark{width:36px;height:36px;border-radius:10px;display:block;box-shadow:0 0 24px rgba(34,211,238,.28)}
-.navlinks{display:flex;gap:10px;font-size:13px;font-weight:600}
-.navlinks a,.navcta{border:1px solid rgba(34,211,238,.45);color:var(--cyan);padding:9px 16px;border-radius:999px;
-  font-size:13px;font-weight:700;transition:.2s;white-space:nowrap}
-.navlinks a:hover,.navcta:hover{background:rgba(34,211,238,.10);box-shadow:0 0 22px rgba(34,211,238,.18)}
-@media(max-width:720px){.navlinks{display:none}}
+header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);
+  background:rgba(7,11,20,.86);backdrop-filter:blur(14px)}
+.nav{max-width:var(--max);margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.16em;font-size:15px;flex:0 0 auto}
+.mark{width:34px;height:34px;border-radius:10px;display:block;box-shadow:0 0 24px rgba(34,211,238,.28)}
+.navlinks{display:flex;gap:5px;font-size:12.5px;font-weight:700;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{padding:8px 12px;border-radius:999px;color:#a9b6c8;white-space:nowrap;border:1px solid transparent;transition:.2s}
+.navlinks a:hover{color:var(--cyan);background:rgba(34,211,238,.08);border-color:rgba(34,211,238,.28)}
+.navcta{border:1px solid rgba(34,211,238,.45);color:var(--cyan);padding:9px 16px;border-radius:999px;
+  font-size:12.5px;font-weight:750;transition:.2s;white-space:nowrap;flex:0 0 auto}
+.navcta:hover{background:rgba(34,211,238,.10);box-shadow:0 0 22px rgba(34,211,238,.18)}
+@media(max-width:960px){
+  .navlinks{order:3;flex-basis:100%;justify-content:flex-start;padding-bottom:2px;
+    -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+}
+@media(max-width:420px){.navcta{padding:8px 12px;font-size:11.5px}}
 
 /* ---------- Hero ---------- */
-.hero{padding:96px 0 72px}
+.hero{padding:74px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:rgba(148,163,184,.06);
-  padding:7px 14px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
-h1{font-size:clamp(38px,6.2vw,72px);line-height:1.05;letter-spacing:-.035em;margin:26px 0 20px;font-weight:850;max-width:900px}
+  padding:7px 14px;border-radius:999px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);flex:0 0 auto}
+h1{font-size:clamp(36px,5.6vw,66px);line-height:1.04;letter-spacing:-.035em;margin:24px 0 18px;font-weight:850}
 .grad{background:linear-gradient(100deg,var(--cyan),var(--blue) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(16px,2vw,20px);color:var(--mut);max-width:690px}
-.vcard{position:relative;max-width:620px;margin-top:30px;padding:24px 28px;border-radius:18px;overflow:hidden;
+.lead{font-size:clamp(15.5px,1.7vw,18.5px);color:var(--mut);max-width:620px}
+.vcard{position:relative;padding:26px 28px;border-radius:18px;overflow:hidden;
   background:radial-gradient(130% 150% at 0% 0%,rgba(34,211,238,.13),transparent 45%),
              linear-gradient(160deg,rgba(16,26,43,.96),rgba(8,14,26,.96));
   border:1px solid rgba(34,211,238,.24);
@@ -59,35 +76,105 @@ h1{font-size:clamp(38px,6.2vw,72px);line-height:1.05;letter-spacing:-.035em;marg
   background:linear-gradient(180deg,var(--cyan),var(--blue),var(--violet))}
 .vcard-mark{position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:112px;height:112px;opacity:.10}
 .vcard-kicker{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);font-weight:800;margin-bottom:9px}
-.vcard-name{font-size:clamp(21px,2.6vw,26px);font-weight:850;letter-spacing:-.02em;line-height:1.15}
-.vcard-role{color:#cbd5e1;font-size:13.5px;margin-top:8px}
-.vcard-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:17px}
-.vcard-badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;color:#a5f3fc;
-  border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.08);padding:6px 13px;border-radius:999px}
-.vcard-sig{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.vcard-name{font-size:clamp(21px,2.4vw,25px);font-weight:850;letter-spacing:-.02em;line-height:1.15}
+.vcard-role{color:#cbd5e1;font-size:13px;margin-top:8px}
+.vcard-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+.vcard-badge{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:750;color:#a5f3fc;
+  border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.08);padding:6px 12px;border-radius:999px}
+.vcard-sig{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);font-weight:700}
 @media(max-width:560px){.vcard-mark{display:none}.vcard{padding:22px}}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{padding:13px 22px;border-radius:12px;font-weight:750;font-size:14px;display:inline-flex;align-items:center;gap:9px;transition:.2s;border:1px solid transparent}
 .btn.primary{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#04121a;box-shadow:0 10px 30px rgba(34,211,238,.22)}
 .btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(34,211,238,.32)}
 .btn.ghost{border-color:var(--line);background:rgba(148,163,184,.05);color:var(--txt)}
 .btn.ghost:hover{border-color:rgba(34,211,238,.5);color:var(--cyan)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:64px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.stat{background:var(--bg2);padding:24px}
-.stat b{display:block;font-size:30px;font-weight:850;letter-spacing:-.03em;color:#fff}
-.stat small{color:var(--mut);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
-@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:64px 0 48px}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:56px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.stat{background:var(--bg2);padding:22px 24px}
+.stat b{display:block;font-size:29px;font-weight:850;letter-spacing:-.03em;color:#fff}
+.stat small{color:var(--mut);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:52px 0 0}}
 
 /* ---------- Secciones ---------- */
-section.blk{padding:78px 0;border-top:1px solid var(--line)}
-.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);font-weight:800}
-h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:12px 0 14px;font-weight:820}
+section.blk{padding:76px 0;border-top:1px solid var(--line)}
+.kicker{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);font-weight:800}
+h2{font-size:clamp(27px,3.7vw,42px);letter-spacing:-.03em;line-height:1.12;margin:12px 0 14px;font-weight:820}
 .sub{color:var(--mut);max-width:640px}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
 
-/* ---------- Filtros y tarjetas ---------- */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
-.filter{border:1px solid var(--line);background:rgba(148,163,184,.05);color:var(--mut);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}
+/* ---------- Carrusel de servicios ---------- */
+.slider{position:relative;margin-top:8px}
+.slides{display:grid}
+.slide{grid-area:1/1;display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center;
+  padding:36px;border-radius:22px;border:1px solid var(--line);overflow:hidden;position:relative;
+  background:
+    radial-gradient(120% 140% at 100% 0%,rgba(34,211,238,.10),transparent 55%),
+    linear-gradient(160deg,var(--card),var(--card2));
+  box-shadow:0 24px 60px rgba(0,0,0,.32);
+  opacity:0;visibility:hidden;transform:translateX(24px);
+  transition:opacity .5s ease,transform .5s ease,visibility .5s}
+.slide.on{opacity:1;visibility:visible;transform:none}
+.slide-num{position:absolute;right:26px;top:10px;font-size:96px;font-weight:850;line-height:1;color:#fff;opacity:.045;pointer-events:none}
+.slide-body{position:relative;z-index:1}
+.slide-ico{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;margin-bottom:16px;
+  background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.28);color:var(--cyan)}
+.slide-ico svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.slide-body h3{font-size:clamp(24px,3vw,34px);letter-spacing:-.025em;line-height:1.14;margin-bottom:10px}
+.slide-body p{color:var(--mut);font-size:14.5px;max-width:430px}
+.slide-body ul{list-style:none;margin:16px 0 20px;display:grid;gap:7px}
+.slide-body li{display:flex;gap:9px;font-size:13.5px;color:#cbd5e1}
+.slide-body li::before{content:"▸";color:var(--cyan);font-weight:800}
+.slide-media{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0a1322}
+.slide-media img{width:100%;height:100%;object-fit:cover}
+.slider-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px;flex-wrap:wrap}
+.dots{display:flex;gap:8px;flex-wrap:wrap}
+.dot-btn{width:34px;height:6px;border-radius:999px;border:0;background:rgba(148,163,184,.25);cursor:pointer;transition:.25s;position:relative;overflow:hidden}
+.dot-btn.on{background:rgba(34,211,238,.25)}
+.dot-btn.on::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--cyan),var(--blue));
+  transform-origin:left;animation:dotFill 6s linear forwards}
+@keyframes dotFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.arrows{display:flex;gap:8px}
+.arrow{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(148,163,184,.06);
+  color:var(--txt);font-size:20px;cursor:pointer;display:grid;place-items:center;transition:.2s}
+.arrow:hover{border-color:rgba(34,211,238,.55);color:var(--cyan);background:rgba(34,211,238,.10)}
+@media(max-width:840px){
+  .slide{grid-template-columns:1fr;padding:26px;gap:22px}
+  .slide-media{order:-1}
+  .slide-body p{max-width:none}
+  .slide-num{font-size:70px}
+}
+
+/* ---------- Filas de servicio ---------- */
+.svc{padding:74px 0;border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.svc-media{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  background:#0a1322;box-shadow:0 24px 60px rgba(0,0,0,.34)}
+.svc-media img{width:100%}
+.svc-media::after{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+.svc-text .kicker{display:flex;align-items:center;gap:10px}
+.svc-n{font-size:12px;font-weight:800;color:var(--mut);border:1px solid var(--line);
+  border-radius:7px;padding:2px 8px;letter-spacing:.06em}
+.svc-text h2{margin-top:14px}
+.svc-text > p{color:var(--mut);font-size:15px;max-width:520px}
+.svc-list{list-style:none;margin:20px 0 24px;display:grid;gap:11px}
+.svc-list li{display:flex;gap:11px;font-size:14px;color:#cbd5e1;align-items:flex-start}
+.svc-list li::before{content:"";flex:0 0 7px;height:7px;margin-top:9px;border-radius:50%;
+  background:var(--cyan);box-shadow:0 0 10px rgba(34,211,238,.7)}
+.svc-list strong{color:#fff;font-weight:700}
+.svc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.svc-chips span{font-size:10.5px;color:#a5b4c8;border:1px solid var(--line);border-radius:6px;padding:4px 9px;background:rgba(148,163,184,.05)}
+@media(max-width:860px){
+  .svc-row{grid-template-columns:1fr;gap:26px}
+  .svc-row.flip .svc-media{order:0}
+  .svc{padding:56px 0}
+}
+.btn.small{padding:11px 18px;font-size:13px}
+
+/* ---------- Portafolio ---------- */
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:rgba(148,163,184,.05);color:var(--mut);padding:8px 16px;
+  border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit}
 .filter:hover{color:var(--txt);border-color:rgba(34,211,238,.4)}
 .filter.on{background:rgba(34,211,238,.12);border-color:rgba(34,211,238,.55);color:var(--cyan)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -96,7 +183,7 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:
 .card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
   display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
 .card:hover{transform:translateY(-5px);border-color:rgba(34,211,238,.38);box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.thumb{height:190px;overflow:hidden;background:#0a1322;position:relative;border-bottom:1px solid var(--line)}
+.thumb{height:190px;overflow:hidden;background:#0a1322;position:relative;border-bottom:1px solid var(--line);cursor:zoom-in}
 .thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .4s}
 .card:hover .thumb img{transform:scale(1.05)}
 .chip{position:absolute;left:12px;top:12px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;
@@ -119,17 +206,19 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:
 .note a:hover{color:#a5f3fc}
 @media(max-width:560px){.note{flex-direction:column;gap:12px;padding:20px}}
 
-/* ---------- Sobre mí / contacto ---------- */
+/* ---------- Perfil / contacto ---------- */
 .two{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
 .panel{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.panel[id]{scroll-margin-top:110px}
 .panel h3{font-size:22px;margin-bottom:12px}
 .panel p{color:var(--mut);font-size:14px}
 .list{list-style:none;margin-top:20px;display:grid;gap:12px}
 .list li{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#cbd5e1}
 .list li::before{content:"▸";color:var(--cyan);font-weight:800}
 .contactos{display:grid;gap:14px;margin-top:22px}
-.cont{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;padding:18px;background:rgba(148,163,184,.04);transition:.2s}
+.cont{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;padding:18px;
+  background:rgba(148,163,184,.04);transition:.2s}
 .cont:hover{border-color:rgba(34,211,238,.45);transform:translateX(3px)}
 .ico{width:44px;height:44px;flex:0 0 44px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:15px;
   color:var(--cyan);background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.22)}
@@ -140,8 +229,7 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:12.5px}
 .flexfoot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 
-/* Visor de imagen a pantalla completa */
-.thumb{cursor:zoom-in}
+/* ---------- Visor de imagen ---------- */
 .lightbox{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px;
   background:rgba(3,6,12,.94);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .25s}
 .lightbox.open{opacity:1;pointer-events:auto}
@@ -160,7 +248,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
   letter-spacing:.1em;font-weight:700;background:rgba(3,6,12,.65);padding:6px 14px;border-radius:999px;border:1px solid var(--line);z-index:3}
 @media(max-width:560px){.lb-nav{width:44px;height:44px;font-size:28px}.lb-nav.prev{left:10px}.lb-nav.next{right:10px}}
 
-/* Boton flotante de WhatsApp */
+/* ---------- Boton flotante de WhatsApp ---------- */
 .wa-float{position:fixed;right:22px;bottom:22px;z-index:90;width:58px;height:58px;border-radius:50%;
   display:grid;place-items:center;background:#25d366;box-shadow:0 10px 30px rgba(37,211,102,.42);
   transition:transform .2s,box-shadow .2s}
@@ -172,6 +260,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.slide{transition:none}}
 </style>
 </head>
 <body>
@@ -179,7 +268,12 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 <header>
   <div class="nav">
     <a href="#inicio" class="brand"><img class="mark" src="imagenes/logo.svg" alt="Logotipo CUSOFT"> CUSOFT</a>
-    <nav class="navlinks">
+    <nav class="navlinks" aria-label="Servicios">
+      <a href="#redes">Redes</a>
+      <a href="#camaras">Cámaras</a>
+      <a href="#software">Software</a>
+      <a href="#soporte">Soporte</a>
+      <a href="#fabricacion">3D</a>
       <a href="#sistemas">Sistemas</a>
       <a href="#perfil">Perfil</a>
     </nav>
@@ -190,38 +284,244 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 <main class="wrap">
 
   <div class="hero" id="inicio">
-    <span class="eyebrow"><span class="dot"></span> Desarrollo de software a medida</span>
-    <h1>Sistemas que ponen <span class="grad">orden a la operación</span> de tu negocio.</h1>
-    <p class="lead">Once soluciones propias para web, escritorio y móvil, diseñadas para controlar ventas, inventario, rutas, cobros y procesos críticos con datos confiables y trazabilidad real.</p>
-    <div class="vcard">
-      <img class="vcard-mark" src="imagenes/logo.svg" alt="">
-      <div class="vcard-kicker">Perfil profesional</div>
-      <div class="vcard-name">Carlos Alberto Ramírez</div>
-      <div class="vcard-role">Ingeniero en Sistemas · Master en Informática Aplicada</div>
-      <div class="vcard-foot">
-        <span class="vcard-badge"><span class="dot"></span>15 años de experiencia</span>
-        <span class="vcard-sig">Software a medida</span>
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Servicios tecnológicos · Punto Fijo</span>
+        <h1>Redes, cámaras y software que <span class="grad">trabajan sin fallar</span>.</h1>
+        <p class="lead">Ingeniería informática aplicada: instalamos y mantenemos la infraestructura de tu negocio y desarrollamos los sistemas que la controlan. Una sola persona responsable, desde el cable hasta el reporte.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://wa.me/584248042903" target="_blank" rel="noopener">💬 Pedir diagnóstico</a>
+          <a class="btn ghost" href="#servicios">Ver servicios ↓</a>
+        </div>
       </div>
-    </div>
-    <div class="btns">
-      <a class="btn primary" href="https://wa.me/584248042903">💬 Escribir por WhatsApp</a>
-      <a class="btn ghost" href="mailto:capupo2016@gmail.com">✉ Enviar correo</a>
+
+      <div class="vcard">
+        <img class="vcard-mark" src="imagenes/logo.svg" alt="">
+        <div class="vcard-kicker">Perfil profesional</div>
+        <div class="vcard-name">Carlos Alberto Ramírez</div>
+        <div class="vcard-role">Ingeniero en Sistemas · Master en Informática Aplicada</div>
+        <div class="vcard-foot">
+          <span class="vcard-badge"><span class="dot"></span>15 años de experiencia</span>
+          <span class="vcard-sig">CUSOFT</span>
+        </div>
+      </div>
     </div>
 
     <div class="stats">
+      <div class="stat"><b>5</b><small>Líneas de servicio</small></div>
       <div class="stat"><b>11</b><small>Sistemas propios</small></div>
-      <div class="stat"><b>3</b><small>Plataformas</small></div>
       <div class="stat"><b>15</b><small>Años de experiencia</small></div>
-      <div class="stat"><b>100%</b><small>Adaptables a tu operación</small></div>
+      <div class="stat"><b>100%</b><small>Atención directa</small></div>
     </div>
   </div>
 
+  <section class="blk" id="servicios">
+    <div class="head reveal">
+      <div>
+        <div class="kicker">Lo que hago</div>
+        <h2>Cinco frentes, una misma exigencia.</h2>
+        <p class="sub">De la instalación física al sistema que la administra. Todo bajo una sola responsabilidad técnica.</p>
+      </div>
+    </div>
+
+    <div class="slider reveal" id="slider" aria-roledescription="carrusel" aria-label="Servicios">
+      <div class="slides">
+
+        <article class="slide on" aria-hidden="false">
+          <span class="slide-num">01</span>
+          <div class="slide-body">
+            <span class="slide-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a15 15 0 0 1 18 0"/><path d="M6.5 12.5a10 10 0 0 1 11 0"/><path d="M10 16a5 5 0 0 1 4 0"/><circle cx="12" cy="19.5" r="1.1"/></svg></span>
+            <h3>Redes e internet</h3>
+            <p>Enlaces inalámbricos, fibra óptica y redes locales con cobertura real y estabilidad medida, no prometida.</p>
+            <ul>
+              <li>Enlaces punto a punto y repetidores</li>
+              <li>Fibra óptica y cableado estructurado</li>
+              <li>Configuración de routers y switches</li>
+            </ul>
+            <a class="btn primary small" href="#redes">Ver detalle →</a>
+          </div>
+          <div class="slide-media"><img src="imagenes/redes.svg" alt="Redes e internet"></div>
+        </article>
+
+        <article class="slide" aria-hidden="true">
+          <span class="slide-num">02</span>
+          <div class="slide-body">
+            <span class="slide-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="13" height="8" rx="2.5"/><path d="M15 9.5 22 6.5v8L15 12"/><circle cx="7.5" cy="11" r="1.8"/><path d="M6.5 15v3M11 15v3"/></svg></span>
+            <h3>Seguridad electrónica</h3>
+            <p>Cámaras CCTV e IP instaladas con criterio: puntos cubiertos, grabación confiable y acceso remoto que sí funciona.</p>
+            <ul>
+              <li>Instalación y configuración de cámaras</li>
+              <li>Grabadores, discos y respaldo</li>
+              <li>Monitoreo desde el teléfono</li>
+            </ul>
+            <a class="btn primary small" href="#camaras">Ver detalle →</a>
+          </div>
+          <div class="slide-media"><img src="imagenes/camaras.svg" alt="Cámaras de seguridad"></div>
+        </article>
+
+        <article class="slide" aria-hidden="true">
+          <span class="slide-num">03</span>
+          <div class="slide-body">
+            <span class="slide-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6 3.5 12l5 6"/><path d="M15.5 6l5 6-5 6"/><path d="M13 4l-2 16"/></svg></span>
+            <h3>Software y web</h3>
+            <p>Sistemas a medida para escritorio, web y móvil. Once aplicaciones propias resuelven ventas, inventario, rutas y cobros.</p>
+            <ul>
+              <li>Desarrollo a la medida del proceso</li>
+              <li>Aplicaciones web, de escritorio y Android</li>
+              <li>Hosting, despliegue y respaldo</li>
+            </ul>
+            <a class="btn primary small" href="#software">Ver detalle →</a>
+          </div>
+          <div class="slide-media"><img src="imagenes/software.svg" alt="Software y web"></div>
+        </article>
+
+        <article class="slide" aria-hidden="true">
+          <span class="slide-num">04</span>
+          <div class="slide-body">
+            <span class="slide-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5a4.8 4.8 0 0 0-4.2 7.1l-6.6 6.6a1.6 1.6 0 0 0 0 2.3l1.3 1.3a1.6 1.6 0 0 0 2.3 0l6.6-6.6a4.8 4.8 0 0 0 6-6.4l-2.6 2.6-2.6-.7-.7-2.6 2.6-2.6a4.8 4.8 0 0 0-2.1-1Z"/></svg></span>
+            <h3>Soporte técnico</h3>
+            <p>Instalación, optimización y mantenimiento de Windows y equipos de cómputo. Diagnóstico honesto y reparación con seguimiento.</p>
+            <ul>
+              <li>Formateo, respaldo y migración</li>
+              <li>Limpieza, pasta térmica y rendimiento</li>
+              <li>Redes domésticas y de oficina</li>
+            </ul>
+            <a class="btn primary small" href="#soporte">Ver detalle →</a>
+          </div>
+          <div class="slide-media"><img src="imagenes/soporte.svg" alt="Soporte técnico"></div>
+        </article>
+
+        <article class="slide" aria-hidden="true">
+          <span class="slide-num">05</span>
+          <div class="slide-body">
+            <span class="slide-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6 21 7.2v9.6L12 21.4 3 16.8V7.2Z"/><path d="M3 7.2 12 11.8 21 7.2"/><path d="M12 11.8v9.6"/></svg></span>
+            <h3>Fabricación digital 3D</h3>
+            <p>Diseño e impresión 3D de piezas personalizadas y repuestos difíciles de conseguir. Medida exacta, material adecuado.</p>
+            <ul>
+              <li>Diseño de piezas a medida</li>
+              <li>Repuestos y adaptadores</li>
+              <li>Prototipos y series cortas</li>
+            </ul>
+            <a class="btn primary small" href="#fabricacion">Ver detalle →</a>
+          </div>
+          <div class="slide-media"><img src="imagenes/fabricacion-3d.svg" alt="Fabricación digital 3D"></div>
+        </article>
+
+      </div>
+
+      <div class="slider-bar">
+        <div class="dots" id="dots" role="tablist" aria-label="Elegir servicio">
+          <button class="dot-btn on" aria-label="Servicio 1"></button>
+          <button class="dot-btn" aria-label="Servicio 2"></button>
+          <button class="dot-btn" aria-label="Servicio 3"></button>
+          <button class="dot-btn" aria-label="Servicio 4"></button>
+          <button class="dot-btn" aria-label="Servicio 5"></button>
+        </div>
+        <div class="arrows">
+          <button class="arrow" id="prevSlide" aria-label="Servicio anterior">‹</button>
+          <button class="arrow" id="nextSlide" aria-label="Servicio siguiente">›</button>
+        </div>
+      </div>
+    </div>
+  <section class="svc" id="redes">
+    <div class="svc-row">
+      <div class="svc-media reveal"><img src="imagenes/redes.svg" alt="Instalación de redes e internet"></div>
+      <div class="svc-text reveal">
+        <div class="kicker"><span class="svc-n">01</span> Redes e internet</div>
+        <h2>Redes que no se caen.</h2>
+        <p>Una red mal instalada se nota en cada venta, cada llamada y cada cámara que deja de grabar. Diseño la cobertura, tiendo el cable y dejo todo documentado y probado.</p>
+        <ul class="svc-list">
+          <li><span><strong>Enlaces inalámbricos</strong> punto a punto para locales, galpones y viviendas.</span></li>
+          <li><span><strong>Fibra óptica y cableado estructurado</strong> con puntos identificados y probados.</span></li>
+          <li><span><strong>Routers, switches y repetidores</strong> configurados, con nombres y claves propias.</span></li>
+          <li><span><strong>Diagnóstico de caídas, lentitud e interferencia</strong> con solución concreta.</span></li>
+        </ul>
+        <div class="svc-chips"><span>WiFi</span><span>Punto a punto</span><span>Fibra óptica</span><span>Cableado</span><span>Routers</span></div>
+        <a class="btn primary small" href="https://wa.me/584248042903?text=Hola%2C%20necesito%20una%20instalacion%20de%20red" target="_blank" rel="noopener">Cotizar instalación de red →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="camaras">
+    <div class="svc-row flip">
+      <div class="svc-media reveal"><img src="imagenes/camaras.svg" alt="Sistemas de cámaras de vigilancia CCTV e IP"></div>
+      <div class="svc-text reveal">
+        <div class="kicker"><span class="svc-n">02</span> Seguridad electrónica</div>
+        <h2>Cámaras que graban cuando importa.</h2>
+        <p>No se trata de llenar la pared de cámaras: se trata de cubrir los puntos críticos, dejar la grabación estable y poder verla desde el teléfono cuando haga falta.</p>
+        <ul class="svc-list">
+          <li><span><strong>CCTV e IP</strong> con la cámara adecuada para interior, exterior o poca luz.</span></li>
+          <li><span><strong>Grabadores DVR/NVR</strong>, discos y respaldo configurados para no perder video.</span></li>
+          <li><span><strong>Acceso remoto</strong> desde el teléfono, con usuario y contraseña propios.</span></li>
+          <li><span><strong>Mantenimiento</strong>: limpieza de lentes, revisión de cableado y ajuste de cobertura.</span></li>
+        </ul>
+        <div class="svc-chips"><span>CCTV</span><span>IP</span><span>DVR / NVR</span><span>Monitoreo remoto</span><span>Respaldo</span></div>
+        <a class="btn primary small" href="https://wa.me/584248042903?text=Hola%2C%20necesito%20camaras%20de%20seguridad" target="_blank" rel="noopener">Cotizar cámaras →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="software">
+    <div class="svc-row">
+      <div class="svc-media reveal"><img src="imagenes/software.svg" alt="Desarrollo de software a medida"></div>
+      <div class="svc-text reveal">
+        <div class="kicker"><span class="svc-n">03</span> Software y web</div>
+        <h2>Software hecho para tu operación, no al revés.</h2>
+        <p>Once sistemas propios y desarrollo a la medida. Cada aplicación nace de un problema concreto y se construye para usarse todos los días: ventas, inventario, rutas, cobros, reportes y respaldo.</p>
+        <ul class="svc-list">
+          <li><span><strong>Web, escritorio y Android</strong> conectados entre sí, no islas separadas.</span></li>
+          <li><span><strong>Tasa BCV, respaldo y bitácora</strong> en las operaciones sensibles.</span></li>
+          <li><span><strong>Integración oficina–campo</strong> con sincronización y trabajo sin conexión.</span></li>
+          <li><span><strong>Licencias claras</strong>: Venetasa y Evaluador EF gratuitas; el resto, licencia de pago coordinada.</span></li>
+        </ul>
+        <div class="svc-chips"><span>Sistemas a medida</span><span>Web</span><span>Escritorio</span><span>Android</span><span>Hosting</span></div>
+        <a class="btn primary small" href="#sistemas">Ver los 11 sistemas →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="soporte">
+    <div class="svc-row flip">
+      <div class="svc-media reveal"><img src="imagenes/soporte.svg" alt="Soporte técnico a equipos y Windows"></div>
+      <div class="svc-text reveal">
+        <div class="kicker"><span class="svc-n">04</span> Soporte técnico</div>
+        <h2>Equipos rápidos y Windows en orden.</h2>
+        <p>Un computador lento cuesta tiempo y dinero. Reviso el equipo, explico lo que tiene y aplico la solución que corresponde, no la más cara.</p>
+        <ul class="svc-list">
+          <li><span><strong>Formateo e instalación de Windows</strong> con respaldo previo y programas esenciales.</span></li>
+          <li><span><strong>Optimización real</strong>: limpieza física, pasta térmica, discos y arranque.</span></li>
+          <li><span><strong>Mantenimiento preventivo</strong> para oficinas y equipos de trabajo.</span></li>
+          <li><span><strong>Recuperación de accesos y datos</strong> cuando aún es posible.</span></li>
+        </ul>
+        <div class="svc-chips"><span>Windows</span><span>Formateo</span><span>Respaldos</span><span>Limpieza</span><span>Optimización</span></div>
+        <a class="btn primary small" href="https://wa.me/584248042903?text=Hola%2C%20necesito%20soporte%20tecnico" target="_blank" rel="noopener">Pedir soporte →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="fabricacion">
+    <div class="svc-row">
+      <div class="svc-media reveal"><img src="imagenes/fabricacion-3d.svg" alt="Diseño e impresión 3D"></div>
+      <div class="svc-text reveal">
+        <div class="kicker"><span class="svc-n">05</span> Fabricación digital</div>
+        <h2>Piezas que ya no se consiguen.</h2>
+        <p>Diseño e impresión 3D de piezas personalizadas y repuestos difíciles de encontrar. Se modela la pieza según la medida real y se imprime en el material adecuado.</p>
+        <ul class="svc-list">
+          <li><span><strong>Diseño de piezas a medida</strong> a partir de la muestra o de medidas tomadas.</span></li>
+          <li><span><strong>Repuestos y adaptadores</strong> para equipos, mobiliario y maquinaria.</span></li>
+          <li><span><strong>Prototipos y series cortas</strong> para probar antes de fabricar en serie.</span></li>
+          <li><span><strong>Materiales según uso</strong>: piezas rígidas, flexibles o resistentes al calor.</span></li>
+        </ul>
+        <div class="svc-chips"><span>Diseño CAD</span><span>Impresión 3D</span><span>Repuestos</span><span>Prototipos</span><span>Series cortas</span></div>
+        <a class="btn primary small" href="https://wa.me/584248042903?text=Hola%2C%20necesito%20una%20pieza%20en%203D" target="_blank" rel="noopener">Encargar una pieza →</a>
+      </div>
+    </div>
   <section class="blk" id="sistemas">
     <div class="head reveal">
       <div>
-        <div class="kicker">Portafolio</div>
+        <div class="kicker">Portafolio de software</div>
         <h2>Once sistemas, una misma precisión.</h2>
-        <p class="sub">Cada solución resuelve una operación concreta. Todas comparten criterios de control, respaldo de datos y trazabilidad.</p>
+        <p class="sub">Cada solución resuelve una operación concreta. Todas comparten control, respaldo de datos y trazabilidad. Toca una imagen para verla a pantalla completa.</p>
       </div>
       <div class="filters">
         <button class="filter on" data-f="todos">Todos</button>
@@ -329,26 +629,24 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
       <span class="note-ico">i</span>
       <p><a href="https://capupo2016.github.io/venetasa/" target="_blank" rel="noopener">Venetasa</a> y <a href="https://capupo2016.github.io/evaluador-ef/" target="_blank" rel="noopener">Evaluador EF</a> están disponibles para su descarga y uso gratuito en Venezuela, con posibilidad de adaptarse a otros países o contextos cuando se requiera. Las demás aplicaciones se ofrecen bajo licencia de pago, previa coordinación con el desarrollador. También estamos abiertos a propuestas concretas de los clientes para desarrollar sistemas a la medida o adaptar los ya existentes.</p>
     </div>
-  </section>
-
   <section class="blk" id="perfil">
     <div class="two">
       <div class="panel reveal">
         <div class="kicker">Perfil</div>
         <h3>Ingeniería con criterio de negocio.</h3>
-        <p><strong style="color:#e8eef8">Carlos Alberto Ramírez</strong> · Desarrollo software desde hace 15 años, combinando formación formal y trabajo directo con operaciones reales. Cada sistema nace de una necesidad concreta y se construye para ser usado todos los días, no solo para verse bien.</p>
+        <p><strong style="color:#e8eef8">Carlos Alberto Ramírez</strong> · Ingeniero en Sistemas y Master en Informática Aplicada, con 15 años resolviendo infraestructura y software en operaciones reales. Cada instalación y cada sistema se construye para ser usado todos los días, no solo para verse bien.</p>
         <ul class="list">
-          <li>Ingeniero en Sistemas y Master en Informática Aplicada.</li>
-          <li>Web, escritorio y móvil, integradas entre sí.</li>
-          <li>Tasa BCV automática, respaldo y restauración de datos.</li>
-          <li>Bitácora y trazabilidad en las operaciones sensibles.</li>
-          <li>Adaptación a los procesos y al ritmo de cada cliente.</li>
+          <li>Redes, fibra óptica y enlaces inalámbricos.</li>
+          <li>Cámaras CCTV/IP, grabación y monitoreo remoto.</li>
+          <li>Sistemas web, de escritorio y Android integrados.</li>
+          <li>Soporte técnico y mantenimiento de equipos.</li>
+          <li>Diseño e impresión 3D de piezas y repuestos.</li>
         </ul>
       </div>
       <div class="panel reveal" id="contacto">
         <div class="kicker">Contacto directo</div>
-        <h3>¿Tienes una operación que ordenar?</h3>
-        <p>Dime qué necesitas resolver y te propongo la solución exacta, sin vueltas ni compromisos.</p>
+        <h3>¿Qué necesitas resolver?</h3>
+        <p>Cuéntame el problema y te propongo la solución exacta: visita, diagnóstico o cotización, sin compromiso.</p>
         <div class="contactos">
           <a class="cont" href="https://wa.me/584248042903" target="_blank" rel="noopener">
             <span class="ico wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span><small>WhatsApp</small><strong>+58 424-8042903</strong></span>
@@ -356,8 +654,11 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
           <a class="cont" href="mailto:capupo2016@gmail.com">
             <span class="ico">✉</span><span><small>Correo electrónico</small><strong>capupo2016@gmail.com</strong></span>
           </a>
+          <div class="cont" style="cursor:default">
+            <span class="ico">📍</span><span><small>Ubicación</small><strong>Punto Fijo, Falcón · Venezuela</strong></span>
+          </div>
         </div>
-        <div class="btns"><a class="btn primary" href="https://wa.me/584248042903">Iniciar conversación →</a></div>
+        <div class="btns"><a class="btn primary" href="https://wa.me/584248042903" target="_blank" rel="noopener">Iniciar conversación →</a></div>
       </div>
     </div>
   </section>
@@ -367,7 +668,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 <footer>
   <div class="wrap flexfoot">
     <span>© <span id="anio"></span> CUSOFT · Carlos Alberto Ramírez.</span>
-    <span>Ingeniero en Sistemas · Master en Informática Aplicada · 15 años de experiencia</span>
+    <span>Redes · Cámaras · Software · Soporte · 3D · Punto Fijo, Venezuela</span>
   </div>
 </footer>
 
@@ -386,7 +687,31 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-siz
 <script>
 document.getElementById('anio').textContent = new Date().getFullYear();
 
-// Visor de imagen a pantalla completa con navegacion
+/* ---- Carrusel de servicios ---- */
+var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+var dots = Array.prototype.slice.call(document.querySelectorAll('.dot-btn'));
+var slideIdx = 0, slideTimer = null;
+function irSlide(i){
+  slideIdx = (i + slides.length) % slides.length;
+  slides.forEach(function(s, n){
+    s.classList.toggle('on', n === slideIdx);
+    s.setAttribute('aria-hidden', n === slideIdx ? 'false' : 'true');
+  });
+  dots.forEach(function(d, n){
+    d.classList.remove('on');
+    if (n === slideIdx) { void d.offsetWidth; d.classList.add('on'); }
+  });
+}
+function autoSlide(){ clearInterval(slideTimer); slideTimer = setInterval(function(){ irSlide(slideIdx + 1); }, 6000); }
+document.getElementById('nextSlide').addEventListener('click', function(){ irSlide(slideIdx + 1); autoSlide(); });
+document.getElementById('prevSlide').addEventListener('click', function(){ irSlide(slideIdx - 1); autoSlide(); });
+dots.forEach(function(d, n){ d.addEventListener('click', function(){ irSlide(n); autoSlide(); }); });
+var sliderEl = document.getElementById('slider');
+sliderEl.addEventListener('mouseenter', function(){ clearInterval(slideTimer); });
+sliderEl.addEventListener('mouseleave', autoSlide);
+autoSlide();
+
+/* ---- Visor de imagen a pantalla completa ---- */
 var lb = document.getElementById('lightbox');
 var lbImg = document.getElementById('lbImg');
 var lbCount = document.getElementById('lbCount');
@@ -434,10 +759,11 @@ document.getElementById('lbNext').addEventListener('click', function(){ navegar(
 lb.addEventListener('click', function(e){ if (e.target === lb) cerrarLightbox(); });
 document.addEventListener('keydown', function(e){
   if (e.key === 'Escape') cerrarLightbox();
-  else if (e.key === 'ArrowLeft') navegar(-1);
-  else if (e.key === 'ArrowRight') navegar(1);
+  else if (e.key === 'ArrowLeft' && lb.classList.contains('open')) navegar(-1);
+  else if (e.key === 'ArrowRight' && lb.classList.contains('open')) navegar(1);
 });
 
+/* ---- Filtros del portafolio ---- */
 document.querySelectorAll('.filter').forEach(function(btn){
   btn.addEventListener('click', function(){
     document.querySelectorAll('.filter').forEach(function(b){ b.classList.remove('on'); });
@@ -449,6 +775,7 @@ document.querySelectorAll('.filter').forEach(function(btn){
   });
 });
 
+/* ---- Aparicion al hacer scroll ---- */
 var obs = new IntersectionObserver(function(entries){
   entries.forEach(function(e){
     if (e.isIntersecting) { e.target.classList.add('show'); obs.unobserve(e.target); }
